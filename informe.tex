@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{array,booktabs,longtable}
+
+\newcommand{\pendiente}[1]{\textit{[#1]}}
+\newcommand{\nivel}{\pendiente{0--4}}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+\begin{document}
+
+\begin{titlepage}
+  \raggedright
+  {\Large\bfseries Universidad Técnica Estatal de Quevedo\par}
+  \vspace{0.5em}
+  {\large Facultad de Ciencias de la Computación\par}
+  {\large Carrera de Ingeniería de Software\par}
+
+  \vspace{2em}
+  \rule{\textwidth}{0.7pt}\par
+  \vfill
+
+  {\large ISR-701 Aplicaciones Distribuidas\par}
+  \vspace{1em}
+  {\huge\bfseries Coevaluación de exposiciones\par}
+  \vspace{0.7em}
+  {\Large GA-EXP-02\par}
+
+  \vfill
+  \rule{\textwidth}{0.7pt}\par
+  \vspace{1em}
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{@{}ll@{}}
+    \textbf{Estudiante} & Diego José Giraldo Cagua \\
+    \textbf{Docente} & Gleiston Cicerón Guerrero Ulloa, PhD \\
+    \textbf{Fecha de la sesión} & 26 de noviembre de 2026 \\
+  \end{tabular}
+\end{titlepage}
+
+\section{Grupo 2 (LMRT) --- RPC, gRPC y RMI}
+
+\subsection*{Identificación}
+
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}p{\dimexpr0.75\textwidth-2\tabcolsep\relax}@{}}
+\toprule
+Equipo evaluado & Grupo 2 (LMRT) --- Mera, Loor, Reinoso y Toaquiza \\
+Tema & T1 RPC, T2 gRPC y T3 RMI \\
+Fecha & 26/11/2026 \\
+Hora de inicio & Cerca de las 09:10 (hora prevista 09:00) \\
+Hora de fin & 09:30 \\
+\bottomrule
+\end{tabular}
+
+\subsection*{Evaluación por dimensión}
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\centering\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{\dimexpr0.65\textwidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+
+D1 Cumplimiento de la guía (10) & 3 &
+Presentaron RPC, gRPC y RMI, hicieron una demostración en vivo y plantearon una aplicación al proyecto de revisión técnica vehicular. Loor quedó sin exponer y la comparación REST--gRPC quedó planteada mediante una medición pendiente. \\
+\midrule
+D2 Fundamentación conceptual (20) & 2 &
+Mera explicó las clases y su relación, junto con la explicación del flujo de RMI mediante el diagrama de Reinoso, dando un respaldo parcial. Para justificar un nivel más alto, convendría identificar qué conceptos técnicos explicaron y qué dijeron de cada uno. \\
+\midrule
+D3 Desarrollo técnico (15) & 3 &
+Se observaron a cliente y servidor en procesos distintos y un caso de fallo en vivo. Mera apagó el servidor y la nueva consulta se detuvo. La comparación identificó la latencia p95 como criterio, con \textbf{47,4 ms para REST} y una medición propuesta para gRPC. \\
+\midrule
+D4 Análisis y recomendación (20) & 2 &
+Hubo aplicaciones concretas: gRPC para los servicios de turnos y pagos del RTV, y RMI para verificar correos. La propuesta del RTV explica por qué Inspecciones debe esperar la autorización y qué sucede si se pierde la comunicación. Queda pendiente por identificar cuándo evitar o aprovechar cada tecnología. \\
+\midrule
+D5 Comunicación (25) & 2 &
+Expusieron tres de los cuatro integrantes. El material era legible, al docente le pidió a Toaquiza que repitiera y no hubo preguntas técnicas. La exposición duró aproximadamente 20 minutos. \\
+\midrule
+D6 Fuentes (10) & 3 &
+La diapositiva 9 cita la medición de latencia, la 12 cita la guía de Java RMI de Oracle y las diapositivas 23--27 reúnen las referencias numeradas. Estos ejemplos respaldan la atribución en puntos concretos del material. \\
+\end{longtable}
+
+\subsection*{Nota sugerida}
+
+\[
+  \frac{10(3)+20(2)+15(3)+20(2)+25(2)+10(3)}{4}\times 0{,}1
+  = \frac{235}{4}\times 0{,}1
+  = 5{,}875
+  \approx \mathbf{5{,}88/10}
+\]
+
+\subsection*{Retroalimentación}
+
+\noindent\textbf{Fortaleza.} El ejemplo más concreto fue la consulta de turnos por placa indicando qué relación entre las clases me ayudó a entender la explicación de Mera. El diagrama de Reinoso si precisas qué paso del flujo de RMI ayudandome a seguir el paso a paso del programa que presentó como práctica.
+
+\medskip
+\noindent\textbf{Mejora.} La exposición de Toaquiza fue muy carente de práctica por lo que presentó el código y ejecución sin reforzar con el diagrama como apoyo además la fuerza de voz para exponer es muy baja lo cual impide entender la exposición. El equipo debería concretar en mostrar el código, por ejemplo, la llamada de autorización entre Inspecciones y Turnos y Pagos.
+
+% Repite la sección por cada equipo observado.
+\end{document}
+
+
