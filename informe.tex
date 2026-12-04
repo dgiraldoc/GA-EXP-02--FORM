@@ -36,7 +36,7 @@
   \begin{tabular}{@{}ll@{}}
     \textbf{Estudiante} & Diego José Giraldo Cagua \\
     \textbf{Docente} & Gleiston Cicerón Guerrero Ulloa, PhD \\
-    \textbf{Fecha de la sesión} & 26 de noviembre de 2026 \\
+    \textbf{Fechas de las sesiones} & 26 de noviembre y 3 de diciembre de 2026 \\
   \end{tabular}
 \end{titlepage}
 
@@ -72,16 +72,16 @@ D1 Cumplimiento de la guía (10) & 3 &
 Presentaron RPC, gRPC y RMI, hicieron una demostración en vivo y plantearon una aplicación al proyecto de revisión técnica vehicular. Loor quedó sin exponer y la comparación REST--gRPC quedó planteada mediante una medición pendiente. \\
 \midrule
 D2 Fundamentación conceptual (20) & 2 &
-Mera explicó las clases y su relación, junto con la explicación del flujo de RMI mediante el diagrama de Reinoso, dando un respaldo parcial. Para justificar un nivel más alto, convendría identificar qué conceptos técnicos explicaron y qué dijeron de cada uno. \\
+Tu observación sobre cómo Mera explicó las clases y su relación, junto con la explicación del flujo de RMI mediante el diagrama de Reinoso, da respaldo parcial. Para justificar un nivel más alto, convendría identificar qué conceptos técnicos explicaron y qué dijeron de cada uno. \\
 \midrule
 D3 Desarrollo técnico (15) & 3 &
-Se observaron a cliente y servidor en procesos distintos y un caso de fallo en vivo. Mera apagó el servidor y la nueva consulta se detuvo. La comparación identificó la latencia p95 como criterio, con \textbf{47,4 ms para REST} y una medición propuesta para gRPC. \\
+Observaste cliente y servidor en procesos distintos y un caso de fallo en vivo. Mera apagó el servidor y la nueva consulta se detuvo. La comparación identificó la latencia p95 como criterio, con \textbf{47,4 ms para REST} y una medición propuesta para gRPC. \\
 \midrule
 D4 Análisis y recomendación (20) & 2 &
-Hubo aplicaciones concretas: gRPC para los servicios de turnos y pagos del RTV, y RMI para verificar correos. La propuesta del RTV explica por qué Inspecciones debe esperar la autorización y qué sucede si se pierde la comunicación. Queda pendiente por identificar cuándo evitar o aprovechar cada tecnología. \\
+Hubo aplicaciones concretas: gRPC para los servicios de turnos y pagos del RTV, y RMI para verificar correos. La propuesta del RTV explica por qué Inspecciones debe esperar la autorización y qué sucede si se pierde la comunicación. En tus apuntes queda por identificar cuándo recomendaron evitar cada tecnología. \\
 \midrule
 D5 Comunicación (25) & 2 &
-Expusieron tres de los cuatro integrantes. El material era legible, al docente le pidió a Toaquiza que repitiera y no hubo preguntas técnicas. La exposición duró aproximadamente 20 minutos. \\
+Expusieron tres de los cuatro integrantes. El material era legible, al docente le tocó pedirle a Toaquiza que repitiera y no hubo preguntas técnicas. La exposición duró aproximadamente 20 minutos. El tiempo asignado al equipo sigue sin confirmarse. \\
 \midrule
 D6 Fuentes (10) & 3 &
 La diapositiva 9 cita la medición de latencia, la 12 cita la guía de Java RMI de Oracle y las diapositivas 23--27 reúnen las referencias numeradas. Estos ejemplos respaldan la atribución en puntos concretos del material. \\
@@ -98,12 +98,193 @@ La diapositiva 9 cita la medición de latencia, la 12 cita la guía de Java RMI 
 
 \subsection*{Retroalimentación}
 
-\noindent\textbf{Fortaleza.} El ejemplo más concreto fue la consulta de turnos por placa indicando qué relación entre las clases me ayudó a entender la explicación de Mera. El diagrama de Reinoso si precisas qué paso del flujo de RMI ayudandome a seguir el paso a paso del programa que presentó como práctica.
+\noindent\textbf{Fortaleza.} Tu ejemplo más concreto es la consulta de turnos por placa. En tu redacción, indica qué relación entre las clases te ayudó a entender la explicación de Mera. Puedes sumar el diagrama de Reinoso si precisas qué paso del flujo de RMI te ayudó a seguir.
 
 \medskip
-\noindent\textbf{Mejora.} La exposición de Toaquiza fue muy carente de práctica por lo que presentó el código y ejecución sin reforzar con el diagrama como apoyo además la fuerza de voz para exponer es muy baja lo cual impide entender la exposición. El equipo debería concretar en mostrar el código, por ejemplo, la llamada de autorización entre Inspecciones y Turnos y Pagos.
+\noindent\textbf{Mejora.} La guía pide una mejora accionable. De tus dos ideas, la más fácil de respaldar es la de \textbf{audibilidad}, porque el docente pidió que Toaquiza repitiera. Puedes proponer que compruebe el volumen del micrófono antes de comenzar y ajuste la voz desde el primer bloque. Si prefieres centrarte en el \textbf{PFC}, concreta qué debería mostrar el equipo en el código, por ejemplo, la llamada de autorización entre Inspecciones y Turnos y Pagos.
 
 % Repite la sección por cada equipo observado.
+
+\paragraph{Continuación de LMRT (03/12/2026).}
+Horario individual por confirmar. El bloque de Byron Loor se presentó al final de la jornada. Explicó que \texttt{send()} espera una respuesta y mostró que \texttt{sendAsync()} devolvió un futuro antes de recibir el JSON. En la práctica, la llamada bloqueante devolvió HTTP 200 y la prueba lenta agotó el plazo. La nota de la sesión del 26 de noviembre se conserva por separado.
+% D2: send() bloqueante y sendAsync() devuelve el futuro antes de recibir el JSON.
+% D3: HTTP 200, aviso del futuro recibido y agotamiento del plazo en la prueba lenta.
+% Revisar D1, D2, D3 y D5 de LMRT si la evaluación se consolida entre las dos fechas.
+
+\noindent\textbf{Horario general del 03/12/2026.} 07:43--09:38.
+
+\section{CCEG --- Servicios web SOAP y REST}
+\subsection*{Identificación}
+\noindent\begin{tabular}{@{}p{0.25\textwidth}p{\dimexpr0.75\textwidth-2\tabcolsep\relax}@{}}
+\toprule
+Equipo evaluado & CCEG: Calderon, Coronel, Emanuel y García (confirmar integrantes) \\
+Tema & T6 Servicios y microservicios SOAP/REST \\
+Fecha & 03/12/2026 \\
+Hora de inicio & Por confirmar \\
+Hora de fin & Por confirmar \\
+\bottomrule
+\end{tabular}
+
+\subsection*{Evaluación por dimensión}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\centering\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-0.25\textwidth-0.10\textwidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+% Comparación teórica SOAP/REST por arquitectura. Prácticas separadas.
+D1 Cumplimiento de la guía (10) & 3 & Comparación teórica de SOAP y REST por arquitectura. Cada práctica se ejecutó por separado. \\
+\midrule
+% Calderon: intercambio XML. Emanuel: WSDL, reserva de laboratorio y SOAP Fault.
+D2 Fundamentación conceptual (20) & 2 & Calderón explicó el intercambio de mensajes XML. Emanuel mostró el WSDL y el intercambio para validar una reserva. \\
+\midrule
+% García apagó el servidor de turnos: dato sin actualizar hasta la reconexión. Emanuel: HTTP 200 y HTTP 500 al omitir hora de fin.
+D3 Desarrollo técnico (15) & 3 & García apagó el servidor de turnos y el dato visible se actualizó al reconectar. La reserva devolvió HTTP 200 y, al omitir la hora de fin, HTTP 500 con SOAP Fault. \\
+\midrule
+% Reserva de laboratorio y validación XML. Confirmar límites o recomendación oral.
+D4 Análisis y recomendación (20) & 2 & Se presentó SOAP para validar reservas de laboratorio. La comparación se limitó a la arquitectura de los proyectos. \\
+\midrule
+% Diapositivas como apoyo, explicación con sus palabras, material comprensible, sin preguntas. Confirmar bloque de Coronel.
+D5 Comunicación (25) & 3 & Los integrantes explicaron con sus palabras y usaron diapositivas legibles como apoyo. No hubo preguntas. \\
+\midrule
+% Diapositivas no disponibles. Anotar fuente visible solo si se recuerda.
+D6 Fuentes (10) & Pend. & Fuentes visibles por confirmar. Las diapositivas del grupo no están disponibles para cotejo. \\
+\end{longtable}
+
+\subsection*{Nota sugerida}
+\[
+\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{40}
+\]
+\noindent Con D6 pendiente, el subtotal es $230/40=5{,}75$. La nota se obtiene con $(230+10D_6)/40$.
+
+\subsection*{Retroalimentación}
+% Fortaleza: Diagrama y contextualización antes de la práctica.
+\noindent\textbf{Fortaleza.} Los diagramas previos a las prácticas ayudaron a ubicar la arquitectura y a seguir el intercambio XML de la reserva.
+
+\medskip
+% Mejora: Comparar la misma operación en SOAP y REST con resultados verificables.
+\noindent\textbf{Mejora.} Ejecutar la misma operación en SOAP y REST y mostrar la solicitud y la respuesta de cada alternativa.
+
+\section{EJPZ --- WebSockets, TCP y UDP}
+\subsection*{Identificación}
+\noindent\begin{tabular}{@{}p{0.25\textwidth}p{\dimexpr0.75\textwidth-2\tabcolsep\relax}@{}}
+\toprule
+Equipo evaluado & EJPZ: España, Jaramillo, Paca y Zambrano \\
+Tema & T4 Sockets TCP/UDP y WebSockets \\
+Fecha & 03/12/2026 \\
+Hora de inicio & Por confirmar \\
+Hora de fin & Por confirmar \\
+\bottomrule
+\end{tabular}
+
+\subsection*{Evaluación por dimensión}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\centering\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-0.25\textwidth-0.10\textwidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+% Cada expositor mostró su tema en el proyecto. Comparación cualitativa.
+D1 Cumplimiento de la guía (10) & 3 & Se presentaron TCP, UDP y WebSockets con ejemplos en los proyectos. La comparación fue cualitativa. \\
+\midrule
+% España: saludo de tres vías y contraste con UDP. Paca: PING/PONG. Jaramillo: configuración de WebSockets.
+D2 Fundamentación conceptual (20) & 2 & España explicó el saludo de tres vías de TCP y contrastó la entrega con UDP. Paca explicó PING/PONG. \\
+\midrule
+% UDP sin confirmación; WebSocket con mensajes periódicos; detención de PostgreSQL y salida en rojo. Confirmar mensaje exacto si se recuerda.
+D3 Desarrollo técnico (15) & 3 & El cliente UDP envió sin esperar confirmación. Durante la detención de PostgreSQL aparecieron líneas de error en IntelliJ y al reactivar el servicio se pudo iniciar sesión. \\
+\midrule
+% Arquitectura con Angular, Spring Boot y PostgreSQL. Sin medición comparativa ni criterio de selección observado.
+D4 Análisis y recomendación (20) & 2 & Se mostró la comunicación entre Angular, Spring Boot y PostgreSQL. No se registraron criterios de selección entre las tecnologías. \\
+\midrule
+% Participación de todos, apoyos legibles y explicación oral comprensible, sin preguntas.
+D5 Comunicación (25) & 3 & Los cuatro integrantes explicaron con sus palabras y usaron diapositivas legibles. No hubo preguntas. \\
+\midrule
+% Diapositivas no disponibles. Confirmar si hubo cita visible.
+D6 Fuentes (10) & Pend. & Fuentes visibles por confirmar. Las diapositivas del grupo no están disponibles para cotejo. \\
+\end{longtable}
+
+\subsection*{Nota sugerida}
+\[
+\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{40}
+\]
+\noindent Con D6 pendiente, el subtotal es $230/40=5{,}75$. La nota se obtiene con $(230+10D_6)/40$.
+
+\subsection*{Retroalimentación}
+% Fortaleza: Diagramas para seguir la comunicación entre componentes.
+\noindent\textbf{Fortaleza.} Los diagramas ayudaron a seguir la comunicación entre el cliente, el backend y los servicios del proyecto.
+
+\medskip
+% Mejora: Mostrar un diagrama antes del caso PostgreSQL y señalar en la salida el error y la recuperación.
+\noindent\textbf{Mejora.} Mostrar el diagrama de la conexión con PostgreSQL y señalar en pantalla qué operación falla y cuál se recupera al reactivar el servicio.
+
+\section{Equipo MQTT --- Pub/Sub, MQTT, JMS y AMQP}
+\subsection*{Identificación}
+\noindent\begin{tabular}{@{}p{0.25\textwidth}p{\dimexpr0.75\textwidth-2\tabcolsep\relax}@{}}
+\toprule
+Equipo evaluado & Luis Mario Zambrano Párraga, Carlos Manotoa, Nixon Piguave y John Silva \\
+Tema & T5 Pub/Sub MQTT y JMS, con AMQP \\
+Fecha & 03/12/2026 \\
+Hora de inicio & Por confirmar \\
+Hora de fin & Por confirmar \\
+\bottomrule
+\end{tabular}
+
+\subsection*{Evaluación por dimensión}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\centering\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-0.25\textwidth-0.10\textwidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dimensión (peso)} & \textbf{Nivel} & \textbf{Evidencia observable} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+% Pruebas de publicación, suscripción y fallos. Silva comparó AMQP, MQTT y JMS en teoría.
+D1 Cumplimiento de la guía (10) & 3 & Se explicaron Pub/Sub, MQTT, JMS y AMQP. Silva comparó las alternativas en teoría y se ejecutaron pruebas de caída y recuperación. \\
+\midrule
+% Bróker y suscripciones; MQTT como protocolo, JMS como API Java; exchanges, bindings y colas en AMQP.
+D2 Fundamentación conceptual (20) & 3 & El equipo explicó el bróker y las suscripciones; presentó MQTT como protocolo y JMS como API de Java. Silva explicó exchanges, bindings y colas. \\
+\midrule
+% Manotoa: mensaje recibido al reconectar. Silva: mensaje pendiente en RabbitMQ y entrega al reactivar el correo. Sin medición comparativa.
+D3 Desarrollo técnico (15) & 3 & Manotoa mostró la entrega al reconectar el suscriptor. Silva reactivó el servicio de correo y el mensaje pendiente salió de la cola. No se presentaron mediciones comparativas. \\
+\midrule
+% AMQP para eventos asíncronos con colas durables y confirmaciones. Confirmar condiciones para preferir MQTT o JMS.
+D4 Análisis y recomendación (20) & 2 & Silva recomendó AMQP para eventos asíncronos con colas durables y confirmaciones. No se registró cuándo preferir MQTT o JMS. \\
+\midrule
+% Participación de todos, material comprensible y explicación con sus palabras, sin preguntas.
+D5 Comunicación (25) & 3 & Los cuatro integrantes explicaron con sus palabras y usaron diapositivas legibles. No hubo preguntas. \\
+\midrule
+% PDF: p. 7 cita OASIS MQTT [9]; pp. 9--10 citan Jakarta Messaging [17]. Referencias en pp. 12--14.
+D6 Fuentes (10) & 3 & La página 7 cita OASIS MQTT [9] y las páginas 9--10 citan Jakarta Messaging [17]. Las referencias se reúnen en las páginas 12--14. \\
+\end{longtable}
+
+\subsection*{Nota sugerida}
+\[
+\frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{40}
+\]
+\noindent Con los seis niveles: $(10(3)+20(3)+15(3)+20(2)+25(3)+10(3))/40=7{,}00/10$.
+
+\subsection*{Retroalimentación}
+% Fortaleza: Diagramas del recorrido de mensajes y recuperación en RabbitMQ.
+\noindent\textbf{Fortaleza.} Los diagramas mostraron el recorrido de los mensajes y la cola de RabbitMQ permitió comprobar la entrega al reactivar el consumidor.
+
+\medskip
+% Mejora: Medir el tiempo de entrega antes y después de la reconexión y mostrar los eventos de cada consumidor.
+\noindent\textbf{Mejora.} Mostrar una traza con la hora de publicación, la reconexión y la entrega para medir cuánto tarda en recibirse el mensaje pendiente.
+
+
 \end{document}
 
 
